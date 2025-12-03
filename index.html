@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Kinto´s – Carta Interactiva</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <!-- PANTALLA 1: ELECCIÓN DE IDIOMA -->
+    <section id="language-screen" class="screen">
+      <div class="language-layout">
+        <!-- Columna izquierda: marca + especial de la casa -->
+        <div class="branding">
+          <header class="brand-header">
+            <div class="brand-logo">
+              <span class="logo-circle">🍗</span>
+            </div>
+            <div>
+              <h1 class="brand-title">Kinto´s</h1>
+              <p class="brand-subtitle">POLLOS A LA BRASA &amp; GRILL</p>
+            </div>
+          </header>
+
+          <p class="brand-tagline">
+            Sabores peruanos para el mundo.<br />
+            Peruvian rotisserie chicken for global guests.
+          </p>
+
+          <section class="hero-plate">
+            <div class="hero-header-row">
+              <span class="hero-badge">★ HOUSE SPECIAL</span>
+            </div>
+            <p class="hero-text">
+              Pollo a la brasa marinado 24 horas, papas crocantes y ensalada fresca.
+            </p>
+            <ul class="hero-highlights">
+              <li>Atención a turistas</li>
+              <li>Carta en varios idiomas</li>
+              <li>Opciones para compartir</li>
+            </ul>
+          </section>
+        </div>
+
+        <!-- Columna derecha: idiomas -->
+        <div class="language-panel">
+          <header class="panel-header">
+            <h2 class="panel-title">Elige tu idioma</h2>
+            <p class="panel-subtitle">
+              Toca un idioma para explorar la carta de Kinto´s.<br />
+              <span class="panel-subnote">
+                Tap a language to explore Kinto´s menu.
+              </span>
+            </p>
+          </header>
+
+          <div id="language-buttons" class="language-buttons">
+            <!-- Aquí se llenan los botones desde app.js -->
+          </div>
+
+          <p class="helper-note">
+            Si necesitas ayuda, llama a nuestro personal.<br />
+            If you need assistance, please call our staff.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANTALLA 2: CARTA / MENÚ -->
+    <section id="menu-screen" class="screen hidden">
+      <!-- Barra superior -->
+      <header class="top-bar">
+        <div class="top-brand">
+          <div class="logo-circle small">🍗</div>
+          <div>
+            <div class="top-title">Kinto´s</div>
+            <div class="top-subtitle">
+              Interactive Menu · <span id="selected-language">—</span>
+            </div>
+          </div>
+        </div>
+
+        <button id="back-to-languages" class="top-btn">
+          Cambiar idioma / Change language
+        </button>
+      </header>
+
+      <!-- Contenido principal -->
+      <div class="menu-layout">
+        <!-- Categorías -->
+        <aside class="categories">
+          <div class="section-header">
+            <h2>Categorías</h2>
+            <p class="section-note">
+              Toca una sección para ver los platos.
+            </p>
+          </div>
+          <div id="category-list" class="category-list">
+            <!-- Botones de categoría desde app.js -->
+          </div>
+        </aside>
+
+        <!-- Platos -->
+        <section class="items">
+          <div class="section-header">
+            <h2>Platos</h2>
+            <p class="section-note">
+              Descripción, porción y precio.
+            </p>
+          </div>
+          <div id="item-list" class="item-list">
+            <p class="hint">
+              Elige una categoría para ver los platos.
+            </p>
+          </div>
+        </section>
+      </div>
+
+      <!-- Barra inferior -->
+      <footer class="bottom-bar">
+        <p>Hecho con cariño en Perú · Kinto´s</p>
+        <p>
+          Las imágenes son referenciales. Consulte por alérgenos y opciones
+          especiales con nuestro equipo.
+        </p>
+      </footer>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
